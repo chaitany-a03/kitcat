@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="g5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="50%" stop-color="#047857"/>
+      <stop offset="100%" stop-color="#871d37"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g5)"/>
+  <path d="M400 420l-26.1-23.76C281.2 312 220 256.5 220 188 220 132.5 263.5 89 319 89c31.3 0 61.4 14.6 81 37.6C419.6 103.6 449.7 89 481 89c55.5 0 99 43.5 99 99 0 68.5-61.2 124-153.9 208.24L400 420z" fill="#a7f3d0" opacity="0.85"/>
+  <text x="400" y="490" font-family="sans-serif" font-size="28" fill="#ffffff" text-anchor="middle" letter-spacing="2">SPONTANEOUS ROAD TRIP</text>
+  <text x="400" y="525" font-family="sans-serif" font-size="18" fill="#a7f3d0" text-anchor="middle" opacity="0.8">April 20, 2024</text>
+</svg>

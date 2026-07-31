@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="g4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#450a0a"/>
+      <stop offset="50%" stop-color="#991b1b"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g4)"/>
+  <path d="M400 420l-26.1-23.76C281.2 312 220 256.5 220 188 220 132.5 263.5 89 319 89c31.3 0 61.4 14.6 81 37.6C419.6 103.6 449.7 89 481 89c55.5 0 99 43.5 99 99 0 68.5-61.2 124-153.9 208.24L400 420z" fill="#fde047" opacity="0.85"/>
+  <text x="400" y="490" font-family="sans-serif" font-size="28" fill="#ffffff" text-anchor="middle" letter-spacing="2">SUNSET HILL PICNIC</text>
+  <text x="400" y="525" font-family="sans-serif" font-size="18" fill="#fde047" text-anchor="middle" opacity="0.8">February 14, 2024</text>
+</svg>
